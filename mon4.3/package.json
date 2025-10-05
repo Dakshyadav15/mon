@@ -1,0 +1,13 @@
+{
+  "name": "mon4.3",
+  "version": "1.0.0",
+  "description": "E-commerce catalog with nested variants using MongoDB and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}

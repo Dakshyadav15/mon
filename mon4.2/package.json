@@ -1,0 +1,13 @@
+{
+  "name": "mon4.2",
+  "version": "1.0.0",
+  "description": "Student Management System using MVC and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
